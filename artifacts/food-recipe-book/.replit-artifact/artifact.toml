@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Food Recipe Book"
+version = "1.0.0"
+id = "artifacts/food-recipe-book"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21218
+
+[services.development]
+run = "pnpm --filter @workspace/food-recipe-book run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/food-recipe-book", "run", "build" ]
+publicDir = "artifacts/food-recipe-book/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21218"
+BASE_PATH = "/"

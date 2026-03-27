@@ -1,0 +1,19 @@
+packages:
+  "framer-motion": "Smooth page transitions and scroll animations for premium feel"
+  "react-hook-form": "Performant dynamic forms for ingredients and steps"
+  "@hookform/resolvers": "Zod validation integration for forms"
+  "clsx": "Utility for constructing className strings conditionally"
+  "tailwind-merge": "Utility to merge tailwind classes"
+
+images:
+  - path: "artifacts/food-recipe-book/public/images/hero-spices.png"
+    description: "A beautiful, warm, top-down view of cooking spices, herbs, and a wooden spoon on a dark rustic wooden table, cinematic lighting, food photography"
+    aspect_ratio: "16:9"
+  - path: "artifacts/food-recipe-book/public/images/empty-plate.png"
+    description: "A minimalist, beautifully lit empty ceramic plate on a warm textured tablecloth, inviting and elegant, soft warm lighting"
+    aspect_ratio: "1:1"
+
+notes:
+  - Use API hooks from @workspace/api-client-react
+  - Forms use dynamic field arrays for ingredients and steps
+  - Theme uses warm, earthy tones (terracotta, olive, cream) suitable for a food app
